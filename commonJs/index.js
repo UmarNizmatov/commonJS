@@ -1,0 +1,11 @@
+const math = require("./math.js");
+const user = require("./user.js");
+let user1 = user.createUser("Alice", 30);
+console.log(user.getUserInfo(user1));
+console.log(math.add(5, 3));
+console.log(math.subtract(5, 3));
+console.log(math.multiply(5, 3));
+console.log(math.divide(5, 3));
+// console.log(math.divide(0, 0));
+// let user2 = user.createUser("", -5);
+// console.log(user.getUserInfo(user2));

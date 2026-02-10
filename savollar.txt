@@ -1,0 +1,17 @@
+1.
+node.js bu JavaScriptni brauzerdan tashqarida yani serverda ishlatish imkonini beradigan muhit runtime
+2.
+NPM node package manager yani bu  tayyor kodlar kutubxonalarni dokoni va ularni ornatish va boshqarish vositasi
+3.
+CommonJS va ES Module bizaga boshqa fayldagi kodalrni ishlatishga yoradam beradi farqi CommonJSda require() bilan ishlatiladi va export bu narsa bilan qilindi  module.exports a ES Moduleda import bilan ishlatiladi export esa export {} orqali
+4.
+package.json - bu node.js loyihasining asosiy konfiguratsiya fayli bolib
+u loyihadagi barcha paketlar dependencies haqida malumotlarni saqlaydi va
+node.js uchun tayyor ish muhiti yaratadi
+5.
+nodemon - bu node.js kodlarni avtomatik tarzda run qilish uchun kerak u ozi koda ozgarish bolganda boshqatan kodni run qiladi uni ishlatish uchun biza birinchi bolib npm init -y keyn npm install nodemon -D keyn package.jsondagin scripts  ichiga dev yoki start deb key ochiladi va valueda "nodemon (va fayl nomi yoki .)" yozib yuboriladi shu xolota 
+"scripts": {
+    ...
+  "dev": "nodemon index.js",
+  "start": "node index.js"
+}
